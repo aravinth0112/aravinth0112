@@ -8,16 +8,11 @@
 
 ### 01 / SYSTEM PROFILE
 
-```yaml
-identity: Aravinth R
-focus: [Data Science, AI Engineering, Business Intelligence]
-location: Tamil Nadu, India
-education: B.Tech Computer Science
-```
+![Aravinth R — Data Science, AI, BI; Tamil Nadu; B.Tech Computer Science](assets/system-profile-v2.svg)
 
 ### 02 / TECHNICAL STACK
 
-![Python](https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=d97757) ![SQL](https://img.shields.io/badge/SQL-171717?style=for-the-badge&logo=postgresql&logoColor=d97757) ![Power BI](https://img.shields.io/badge/Power_BI-171717?style=for-the-badge&logoColor=d97757) ![FastAPI](https://img.shields.io/badge/FastAPI-171717?style=for-the-badge&logo=fastapi&logoColor=d97757) ![Next.js](https://img.shields.io/badge/Next.js-171717?style=for-the-badge&logo=nextdotjs&logoColor=d97757)
+![Python, SQL, Power BI, FastAPI, Next.js, Tableau, Pandas, scikit-learn, Git, Excel](assets/technical-stack-v2.svg)
 
 ### 03 / ENGINEERING PROJECTS
 
@@ -27,13 +22,9 @@ Private project source code remains restricted.
 
 ### 04 / GITHUB TELEMETRY
 
-<div align="center">
+![Repository snapshot: 12 projects, 8 private, 4 public](assets/telemetry-v2.svg)
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=aravinth0112&show_icons=true&bg_color=171717&title_color=d97757&icon_color=d97757&text_color=ffffff&hide_border=true)
-
-![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=aravinth0112&bg_color=171717&color=ffffff&line=d97757&point=d97757&hide_border=true)
-
-</div>
+[View GitHub contribution activity](https://github.com/aravinth0112#year-list-container)
 
 ---
 
