@@ -1,6 +1,6 @@
 <div align="center">
 
-![Aravinth R — Developer Intelligence](assets/header-focus-motion.svg)
+![Aravinth R — Developer Intelligence](assets/header-focus.svg)
 
 [![Connect on LinkedIn](assets/linkedin-connect-motion-v2.svg)](https://www.linkedin.com/in/aravinth-r-/) [![Follow on GitHub](assets/github-connect-v1-motion-v2.svg)](https://github.com/aravinth0112)
 
