@@ -1,6 +1,6 @@
 <div align="center">
 
-![Aravinth R — Developer Intelligence](assets/header.svg)
+![Aravinth R — Developer Intelligence](assets/header-clean.svg)
 
 [LinkedIn](https://www.linkedin.com/in/aravinth-r-/)
 
