@@ -6,8 +6,6 @@
 
 </div>
 
-![Personal spiral brand](assets/brand.svg)
-
 ### 01 / SYSTEM PROFILE
 
 ```yaml
