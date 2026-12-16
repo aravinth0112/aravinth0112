@@ -16,11 +16,7 @@
 
 ![Python, SQL, Power BI, FastAPI, Next.js, Tableau, Pandas, scikit-learn, Git, Excel](assets/technical-stack-v2.svg)
 
-**Machine learning:** Python · Pandas · scikit-learn
-
-**Data & analytics:** SQL · Power BI · Tableau · Excel
-
-**Application engineering:** FastAPI · Next.js · React · TypeScript · Git
+![Machine learning: Python, Pandas, scikit-learn. Data and analytics: SQL, Power BI, Tableau, Excel. Application engineering: FastAPI, Next.js, React, TypeScript, Git.](assets/skill-specializations-v1.svg)
 
 ### 03 / ENGINEERING PROJECTS
 
