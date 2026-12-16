@@ -8,7 +8,7 @@
 
 ### 01 / SYSTEM PROFILE
 
-![Aravinth R — Data Science, AI, BI; Tamil Nadu; B.Tech Computer Science](assets/system-profile-v2.svg)
+![Aravinth R — Data Science, AI, BI; Tamil Nadu; B.Tech Computer Science, LPU (Lovely Professional University)](assets/system-profile-v3.svg)
 
 ### 02 / TECHNICAL STACK
 
