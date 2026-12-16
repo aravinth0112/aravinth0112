@@ -2,17 +2,11 @@
 
 ![Aravinth R — Developer Intelligence](assets/header-focus.svg)
 
-[![Connect on LinkedIn](assets/linkedin-connect.svg)](https://www.linkedin.com/in/aravinth-r-/)
-
-[![Follow on GitHub](https://img.shields.io/github/followers/aravinth0112?style=for-the-badge&logo=github&label=Follow%20on%20GitHub&color=d97757&labelColor=171717)](https://github.com/aravinth0112)
+[![Connect on LinkedIn](assets/linkedin-connect.svg)](https://www.linkedin.com/in/aravinth-r-/) [![Follow on GitHub](assets/github-connect-v1.svg)](https://github.com/aravinth0112)
 
 </div>
 
-### Engineering focus
-
-I develop applied machine learning systems, multi-provider AI applications and analytical solutions — from data preparation and model evaluation to API design and deployment.
-
-**Current interests:** model reliability · LLM orchestration · intelligent data products.
+![Engineering focus: I develop applied machine learning systems, multi-provider AI applications and analytical solutions — from data preparation and model evaluation to API design and deployment. Current interests: model reliability, LLM orchestration, intelligent data products.](assets/engineering-focus-v1.svg)
 
 ### 01 / SYSTEM PROFILE
 
