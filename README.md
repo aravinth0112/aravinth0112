@@ -26,20 +26,13 @@
 
 ![Project constellation](assets/project-grid.svg)
 
-| Featured system | Engineering focus |
-| :--- | :--- |
-| [SkillBridge ↗](https://github.com/aravinth0112/skillbridge) | AI-assisted skill matching and API engineering |
-| NeuroSense | Predictive machine learning |
-| WRITER | Multi-provider LLM orchestration |
-| Lost & Found | Intelligent matching and full-stack development |
+![Selected engineering systems: SkillBridge, NeuroSense, WRITER, Lost and Found](assets/featured-work-v1.svg)
 
-Private project source code remains restricted.
+[**Explore SkillBridge →**](https://github.com/aravinth0112/skillbridge) · **Other featured systems:** private source code remains restricted.
 
 ### 04 / LEARNING & COLLABORATION
 
-Generative AI and LLM coursework · Data visualization · Machine learning
-
-Open to collaborating on applied AI, data pipelines, model evaluation and developer tools.
+![Learning focus: Generative AI and LLMs, data visualization, machine learning. Open to collaboration on applied AI, data pipelines, model evaluation and developer tools.](assets/learning-collaboration-v1.svg)
 
 ### 05 / GITHUB TELEMETRY
 
