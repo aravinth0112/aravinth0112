@@ -1,6 +1,6 @@
 <div align="center">
 
-![Aravinth R — Developer Intelligence](assets/header-clean.svg)
+![Aravinth R — Developer Intelligence](assets/header-focus.svg)
 
 [LinkedIn](https://www.linkedin.com/in/aravinth-r-/)
 
@@ -8,7 +8,7 @@
 
 ### 01 / SYSTEM PROFILE
 
-![Aravinth R — Data Science, AI, BI; Tamil Nadu; B.Tech Computer Science, LPU (Lovely Professional University)](assets/system-profile-v3.svg)
+![Aravinth R — Data Science, AI Engineering; Tamil Nadu; B.Tech Computer Science, LPU (Lovely Professional University)](assets/system-profile-v4.svg)
 
 ### 02 / TECHNICAL STACK
 
