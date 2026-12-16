@@ -26,13 +26,13 @@
 
 ![Project constellation](assets/project-grid.svg)
 
-![Selected engineering systems: SkillBridge, NeuroSense, WRITER, Lost and Found](assets/featured-work-v1.svg)
+![Selected engineering systems: SkillBridge, NeuroSense, WRITER, Lost and Found](assets/featured-work-v2.svg)
 
 [**Explore SkillBridge →**](https://github.com/aravinth0112/skillbridge) · **Other featured systems:** private source code remains restricted.
 
 ### 04 / LEARNING & COLLABORATION
 
-![Learning focus: Generative AI and LLMs, data visualization, machine learning. Open to collaboration on applied AI, data pipelines, model evaluation and developer tools.](assets/learning-collaboration-v1.svg)
+![Learning focus: Generative AI and LLMs, data visualization, machine learning. Open to collaboration on applied AI, data pipelines, model evaluation and developer tools.](assets/learning-collaboration-v2.svg)
 
 ### 05 / GITHUB TELEMETRY
 
