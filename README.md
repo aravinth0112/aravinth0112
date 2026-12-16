@@ -2,7 +2,7 @@
 
 ![Aravinth R — Developer Intelligence](assets/header-focus-motion.svg)
 
-[![Connect on LinkedIn](assets/linkedin-connect.svg)](https://www.linkedin.com/in/aravinth-r-/) [![Follow on GitHub](assets/github-connect-v1.svg)](https://github.com/aravinth0112)
+[![Connect on LinkedIn](assets/linkedin-connect-motion-v2.svg)](https://www.linkedin.com/in/aravinth-r-/) [![Follow on GitHub](assets/github-connect-v1-motion-v2.svg)](https://github.com/aravinth0112)
 
 </div>
 
@@ -40,7 +40,7 @@
 
 <div align="center">
 
-[![Explore public repositories](assets/nav-repositories-v2-motion.svg)](https://github.com/aravinth0112?tab=repositories) [![View contribution activity](assets/nav-activity-v2.svg)](https://github.com/aravinth0112#year-list-container)
+[![Explore public repositories](assets/nav-repositories-v2-motion.svg)](https://github.com/aravinth0112?tab=repositories) [![View contribution activity](assets/nav-activity-v2-motion-v2.svg)](https://github.com/aravinth0112#year-list-container)
 
 </div>
 
