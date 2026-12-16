@@ -2,11 +2,15 @@
 
 ![Aravinth R — Developer Intelligence](assets/header-focus.svg)
 
-[![Connect on LinkedIn](assets/linkedin-connect-motion-v2.svg)](https://www.linkedin.com/in/aravinth-r-/) [![Follow on GitHub](assets/github-connect-v1-motion-v2.svg)](https://github.com/aravinth0112)
-
 </div>
 
 ![Engineering focus: I develop applied machine learning systems, multi-provider AI applications and analytical solutions — from data preparation and model evaluation to API design and deployment. Current interests: model reliability, LLM orchestration, intelligent data products.](assets/engineering-focus-v1-motion.svg)
+
+<div align="center">
+
+[![Connect on LinkedIn](assets/linkedin-connect-motion-v2.svg)](https://www.linkedin.com/in/aravinth-r-/) [![Follow on GitHub](assets/github-connect-v1-motion-v2.svg)](https://github.com/aravinth0112)
+
+</div>
 
 ### 01 / SYSTEM PROFILE
 
