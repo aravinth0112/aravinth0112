@@ -1,8 +1,8 @@
 <div align="center">
 
-[![Aravinth R — Developer Intelligence](assets/header.svg)](https://qaivex.site/github-dashboard.html)
+![Aravinth R — Developer Intelligence](assets/header.svg)
 
-[Interactive 3D dashboard](https://qaivex.site/github-dashboard.html) · [Portfolio](https://qaivex.site) · [LinkedIn](https://www.linkedin.com/in/aravinth-r-/)
+[LinkedIn](https://www.linkedin.com/in/aravinth-r-/)
 
 </div>
 
