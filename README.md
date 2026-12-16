@@ -6,6 +6,8 @@
 
 </div>
 
+![Personal spiral brand](assets/brand.svg)
+
 ### 01 / SYSTEM PROFILE
 
 ```yaml
@@ -21,12 +23,9 @@ education: B.Tech Computer Science
 
 ### 03 / ENGINEERING PROJECTS
 
-| System | Focus |
-| :--- | :--- |
-| [SkillBridge](https://github.com/aravinth0112/skillbridge) | AI-powered skill matching |
-| NeuroSense | Predictive machine learning |
-| WRITER | Multi-provider LLM orchestration |
-| Business Intelligence | SQL, DAX, data modeling and analytics |
+![Project constellation](assets/project-grid.svg)
+
+Private project source code remains restricted.
 
 ### 04 / GITHUB TELEMETRY
 
