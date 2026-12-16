@@ -2,7 +2,7 @@
 
 ![Aravinth R — Developer Intelligence](assets/header-focus.svg)
 
-[LinkedIn](https://www.linkedin.com/in/aravinth-r-/)
+[![Connect on LinkedIn](assets/linkedin-connect.svg)](https://www.linkedin.com/in/aravinth-r-/)
 
 </div>
 
