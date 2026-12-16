@@ -24,9 +24,11 @@
 
 ![Selected engineering systems: SkillBridge, NeuroSense, WRITER, Lost and Found](assets/featured-work-v2.svg)
 
-[![Explore SkillBridge public project](assets/explore-skillbridge-v1.svg)](https://github.com/aravinth0112/skillbridge)
+<div align="center">
 
-<sub>Other featured systems have private source code; access remains restricted.</sub>
+[![Explore SkillBridge](assets/nav-skillbridge-v2.svg)](https://github.com/aravinth0112/skillbridge)
+
+</div>
 
 ### 04 / LEARNING & COLLABORATION
 
@@ -36,11 +38,9 @@
 
 ![Repository snapshot: 12 projects, 8 private, 4 public](assets/telemetry-v2.svg)
 
-[![Public stars](https://img.shields.io/github/stars/aravinth0112/skillbridge?style=flat-square&logo=github&label=SkillBridge%20stars&color=d97757)](https://github.com/aravinth0112/skillbridge)
-
 <div align="center">
 
-[![Explore public repositories](assets/public-repos-v1.svg)](https://github.com/aravinth0112?tab=repositories) [![View contribution activity](assets/contributions-v1.svg)](https://github.com/aravinth0112#year-list-container)
+[![Explore public repositories](assets/nav-repositories-v2.svg)](https://github.com/aravinth0112?tab=repositories) [![View contribution activity](assets/nav-activity-v2.svg)](https://github.com/aravinth0112#year-list-container)
 
 </div>
 
